@@ -1,12 +1,12 @@
 <p align="center"><img src="icon.png" width="110" alt="Control Center icon"></p>
 <h1 align="center">Control Center</h1>
 <p align="center">See and control your home PC from your phone: the radio, the computer, the apps.</p>
-<p align="center"><a href="https://github.com/SantaNarko/control-center/releases/latest"><b>Download ControlCenter.exe</b></a></p>
+<p align="center"><a href="https://github.com/Vakajank-cy/control-center/releases/latest"><b>Download ControlCenter.exe</b></a></p>
 
 ---
 
 Control Center is a small program that runs quietly on the home PC (the one that runs the
-[10 FM](https://github.com/SantaNarko/10fm) radio) and serves a page you can open on your phone or any computer.
+[10 FM](https://github.com/Vakajank-cy/10fm) radio) and serves a page you can open on your phone or any computer.
 
 ## What it shows and does
 
@@ -15,7 +15,7 @@ Control Center is a small program that runs quietly on the home PC (the one that
 | 📻 **Radio** | on air or not, what is playing, listeners, songs today, DJ sets. **Restart radio** (it refuses while the news is being prepared). |
 | 🖥️ **Computer** | processor, memory, how long it has been on, battery, every disk with free space. |
 | ⚡ **Power** | lock, sleep, restart, shut down (30 seconds to cancel), cancel. |
-| 💾 **Backup** | when the last [Keeper](https://github.com/SantaNarko/keeper) backup ran and what it copied. |
+| 💾 **Backup** | when the last [Keeper](https://github.com/Vakajank-cy/keeper) backup ran and what it copied. |
 | 🧩 **Apps** | which of my apps are installed and running, start or close them, and which have a newer version on GitHub. |
 | 🔔 **Alerts** | if the radio stops for about a minute it is restarted automatically and your phone gets a notification (ntfy, the same topic as the radio). Also warns when a disk is almost full. |
 

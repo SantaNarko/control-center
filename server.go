@@ -26,7 +26,7 @@ import (
 
 const (
 	appVersion = "1.0.0"
-	updateRepo = "SantaNarko/control-center"
+	updateRepo = "Vakajank-cy/control-center"
 	port       = 8650
 )
 
