@@ -30,6 +30,10 @@ The page works like an app on the phone: in the browser choose **Add to Home Scr
 
 Control Center starts by itself when you sign in to Windows. Settings are in `%APPDATA%\Control Center`.
 
+### Mac and Linux
+
+The same release has `Control-Center-x.y.z-mac-arm64.zip` (Apple chip) / `-mac-x64.zip` (Intel) and, for Linux, an `.AppImage` and `.deb` files (x64, and arm64 for a Raspberry Pi). Run it once: the page opens at `http://localhost:8650`, and from then on it starts by itself when you sign in. It shows the computer's processor, memory, disks and battery, starts and stops your apps, and can lock, sleep, restart or shut down the computer. Restarting Radio Studio is only on Windows, because the radio runs there.
+
 ## Security
 
 - Every page and action needs the password; it is stored only as a PBKDF2-SHA256 hash.

@@ -234,3 +234,6 @@ func runAtLogin() {
 }
 
 func openBrowser(url string) { hidden("rundll32.exe", "url.dll,FileProtocolHandler", url).Start() }
+
+// otherPath is only used on a Mac or Linux computer
+func otherPath(a AppDef) string { return "" }

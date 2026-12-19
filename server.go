@@ -19,13 +19,14 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"runtime"
 	"strings"
 	"sync"
 	"time"
 )
 
 const (
-	appVersion = "1.0.1"
+	appVersion = "1.1.0"
 	updateRepo = "Vakajank-cy/control-center"
 	port       = 8650
 )
@@ -328,6 +329,10 @@ func (s *Server) handler() http.Handler {
 		info := checkForUpdate(updateRepo, appVersion, assetRx)
 		if !info.Newer || info.Asset == "" {
 			jsonOut(w, 200, map[string]any{"newer": false})
+			return
+		}
+		if runtime.GOOS != "windows" {
+			jsonOut(w, 400, map[string]string{"error": "A new version is out: download it from https://github.com/" + updateRepo + "/releases/latest"})
 			return
 		}
 		next, err := downloadUpdate(info.Asset, "ControlCenter.exe", nil)
